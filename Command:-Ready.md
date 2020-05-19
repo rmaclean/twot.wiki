@@ -1,4 +1,4 @@
-# Ready
+# Ready ❔
 
 Running this command will tell you if you are correctly setup by checking the API secrets, and if it finds a `score.json` it will check that too. It also reports how many people you have blocked.
 
