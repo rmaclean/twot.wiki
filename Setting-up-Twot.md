@@ -29,3 +29,9 @@ Once the user secret story is ready, run the following commands, changing the `?
 - `dotnet user-secrets set "twot:apisecret" "???"`
 - `dotnet user-secrets set "twot:accesstoken" "???"`
 - `dotnet user-secrets set "twot:accesssecret" "???"`
+
+## Useful commands
+
+[Init](/rmaclean/twot/wiki/Command:-Init) is a very useful command as it will assist you in creating the files needed to get started with setting up Twot.
+
+Once you are done getting setup, you can run [Ready](/rmaclean/twot/wiki/Command:-Ready) which will tell you if everything is correctly configured.
