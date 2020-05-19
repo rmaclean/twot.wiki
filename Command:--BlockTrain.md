@@ -1,6 +1,6 @@
 # BlockTrain 🚂
 
-This command will allow you to block or mute a user **and ** all their followers. 
+This command will allow you to block or mute a user **and** all their followers. 
 
 ## Important: BlockTrain and people who you follow already
 
@@ -16,7 +16,7 @@ or
 ## Options
 - `target <username>` or `-t <username>`: This specifies the account to target. This account will be blocked or muted and then all accounts who follow them will be blocked/muted as well.
 - `--mute` or `-m` <sup>(optional)</sup>: Mute an account and their followers, rather than block them which is the default.
-- `--log` or `-l` <sup>(optional)</sup>: This option will produce a log file of every account which was impacted by the BlockTrain. This is useful as to have as a way to undo the changes using the unblock command.
+- `--log` or `-l` <sup>(optional)</sup>: This option will produce a log file of every account which was impacted by the BlockTrain. This is useful to have as a way to undo the changes using the unblock command.
 - `--dryrun` <sup>(optional)</sup>: This option will ensure no actions are actually made to the target or their followers.
 
 ## Examples
